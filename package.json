@@ -1,0 +1,9 @@
+{
+  "name": "fixnear-workspace",
+  "version": "1.0.0",
+  "description": "FixNear Local Home Service Marketplace Root Workspace",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev"
+  }
+}
